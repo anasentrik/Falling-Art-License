@@ -10,7 +10,8 @@ out of blocks which collapse as falling blocks.
 Falling Art is licensed under the **GNU General Public License v3.0 or later** (`GPL-3.0-or-later`).
 
 - [`LICENSE`](LICENSE) — full text of the GNU GPL v3.0
-- [`COPYRIGHT`](COPYRIGHT) — copyright notice
+- [`COPYRIGHT`](COPYRIGHT) — copyright notice, inspiration credit, and the parts that are not under the GPL
+  (the Falling Art logo and icon are all rights reserved)
 
 The same `LICENSE` and `COPYRIGHT` files are included inside every released jar.
 
@@ -18,7 +19,12 @@ Falling Art is written from scratch by Anasentrik. It is inspired by
 [Falling Block Art - Minecraft Generator](https://github.com/XetPy1030/Falling-Block-Art-Minecraft-Generator) by XetPy
 (MIT License); the `noise_flood` and `noise_flood_fast` patterns follow the idea of its wave noise generator.
 
-This is not an official Minecraft product. It is not approved by or associated with Mojang or Microsoft.
+The **logo and icon** are excluded: original work by Anasentrik, **not GPL, all rights reserved**. Forks must use
+their own logo (details in [COPYRIGHT](COPYRIGHT)).
+
+This is not an official Minecraft product. It is not approved by or associated with Mojang or Microsoft. Pictures and
+3D models you load into the mod, and the builds, screenshots and videos made from them, are not covered by this
+license and belong to their respective owners.
 
 ## Why the source code is not public yet
 

@@ -13,3 +13,24 @@ noise_flood and noise_flood_fast patterns follow the idea of its wave noise gene
 
 Note: the copyright line inside LICENSE belongs to the Free Software Foundation and covers the text of the license
 itself, not this program.
+
+
+Logo and icon
+-------------
+
+The Falling Art logo and icon are original work by Anasentrik. Copyright (C) 2026 Anasentrik. All rights reserved.
+  Files: src/main/resources/assets/falling_art/icon.png, src/main/resources/assets/falling_art/textures/gui/logo_*.png,
+  tools/logo/falling-art-icon.png, tools/logo/falling-art-logo.png, and the drawing of the logo in tools/make_logo.py
+  These files are NOT licensed under the GPL. They are included only so that this program builds and looks the same
+  as the official release. You may keep them unchanged in unmodified copies of this program, but you may not use
+  them, or anything confusingly similar, for any other project, product, or modified version (fork) without written
+  permission from Anasentrik. A modified version must replace them with its own logo and icon and must not present
+  itself as the official Falling Art.
+
+
+Disclaimer
+----------
+
+This project is not an official Minecraft product. It is not approved by or associated with Mojang or Microsoft.
+Pictures and 3D models you load into the mod, and the builds, screenshots and videos made from them, are not covered
+by this license and belong to their respective owners.
