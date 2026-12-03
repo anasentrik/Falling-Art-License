@@ -8,5 +8,8 @@ version. It is distributed in the hope that it will be useful, but WITHOUT ANY W
 warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License (file LICENSE)
 for more details.
 
+Inspired by "Falling Block Art - Minecraft Generator" by XetPy (MIT License). Falling Art is written from scratch; the
+noise_flood and noise_flood_fast patterns follow the idea of its wave noise generator.
+
 Note: the copyright line inside LICENSE belongs to the Free Software Foundation and covers the text of the license
 itself, not this program.

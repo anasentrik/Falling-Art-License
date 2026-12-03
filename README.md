@@ -14,7 +14,9 @@ Falling Art is licensed under the **GNU General Public License v3.0 or later** (
 
 The same `LICENSE` and `COPYRIGHT` files are included inside every released jar.
 
-Falling Art is original work by Anasentrik.
+Falling Art is written from scratch by Anasentrik. It is inspired by
+[Falling Block Art - Minecraft Generator](https://github.com/XetPy1030/Falling-Block-Art-Minecraft-Generator) by XetPy
+(MIT License); the `noise_flood` and `noise_flood_fast` patterns follow the idea of its wave noise generator.
 
 This is not an official Minecraft product. It is not approved by or associated with Mojang or Microsoft.
 
